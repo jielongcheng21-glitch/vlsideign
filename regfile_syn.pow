@@ -1,0 +1,53 @@
+Loading db file '/apps/design_kits/osu_stdcells_v2p7/synopsys/lib/ami05/osu05_stdcells.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : regfile
+Version: O-2018.06-SP1
+Date   : Tue Apr  7 16:04:35 2026
+****************************************
+
+
+Library(s) Used:
+
+    osu05_stdcells (File: /apps/design_kits/osu_stdcells_v2p7/synopsys/lib/ami05/osu05_stdcells.db)
+
+
+Operating Conditions: typical   Library: osu05_stdcells
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 5    
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+  Cell Internal Power  =   3.0092 mW   (85%)
+  Net Switching Power  = 531.0416 uW   (15%)
+                         ---------
+Total Dynamic Power    =   3.5402 mW  (100%)
+
+Cell Leakage Power     =  38.5958 nW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
+register           2.6104        2.2800e-02           15.5690            2.6332  (  74.38%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.3988            0.5082           23.0268            0.9071  (  25.62%)
+--------------------------------------------------------------------------------------------------
+Total              3.0092 mW         0.5310 mW        38.5958 nW         3.5403 mW
+1

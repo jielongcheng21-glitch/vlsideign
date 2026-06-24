@@ -1,0 +1,331 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nworst 5
+        -max_paths 5
+        -sort_by group
+Design : alucontrol
+Version: O-2018.06-SP1
+Date   : Tue Apr  7 16:01:51 2026
+****************************************
+
+Operating Conditions: typical   Library: osu05_stdcells
+Wire Load Model Mode: top
+
+  Startpoint: funct[3] (input port clocked by vclk)
+  Endpoint: alucont[0] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  funct[3] (in)                            0.06       2.36 r
+  U31/Y (INVX2)                            0.10       2.46 f
+  U32/Y (INVX2)                            0.09       2.54 r
+  U20/Y (NOR2X1)                           0.16       2.71 f
+  U19/Y (NAND3X1)                          0.13       2.83 r
+  U18/Y (OAI21X1)                          0.10       2.93 f
+  U17/Y (NAND3X1)                          0.13       3.06 r
+  U15/Y (NOR2X1)                           0.34       3.40 f
+  alucont[0] (out)                         0.00       3.40 f
+  data arrival time                                   3.40
+
+  clock vclk (rise edge)                  40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -3.40
+  -----------------------------------------------------------
+  slack (MET)                                        35.25
+
+
+  Startpoint: funct[1] (input port clocked by vclk)
+  Endpoint: alucont[0] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  funct[1] (in)                            0.06       2.36 r
+  U33/Y (INVX2)                            0.07       2.43 f
+  U34/Y (INVX2)                            0.13       2.56 r
+  U20/Y (NOR2X1)                           0.14       2.69 f
+  U19/Y (NAND3X1)                          0.13       2.82 r
+  U18/Y (OAI21X1)                          0.10       2.92 f
+  U17/Y (NAND3X1)                          0.13       3.05 r
+  U15/Y (NOR2X1)                           0.34       3.39 f
+  alucont[0] (out)                         0.00       3.39 f
+  data arrival time                                   3.39
+
+  clock vclk (rise edge)                  40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -3.39
+  -----------------------------------------------------------
+  slack (MET)                                        35.26
+
+
+  Startpoint: funct[2] (input port clocked by vclk)
+  Endpoint: alucont[0] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  funct[2] (in)                            0.06       2.36 r
+  U29/Y (INVX2)                            0.07       2.43 f
+  U30/Y (INVX2)                            0.11       2.54 r
+  U22/Y (OR2X1)                            0.25       2.78 r
+  U18/Y (OAI21X1)                          0.12       2.90 f
+  U17/Y (NAND3X1)                          0.13       3.03 r
+  U15/Y (NOR2X1)                           0.34       3.37 f
+  alucont[0] (out)                         0.00       3.37 f
+  data arrival time                                   3.37
+
+  clock vclk (rise edge)                  40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -3.37
+  -----------------------------------------------------------
+  slack (MET)                                        35.28
+
+
+  Startpoint: funct[4] (input port clocked by vclk)
+  Endpoint: alucont[2] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  funct[4] (in)                            0.06       2.36 r
+  U23/Y (INVX2)                            0.10       2.46 f
+  U24/Y (INVX2)                            0.07       2.52 r
+  U13/Y (NOR2X1)                           0.15       2.68 f
+  U12/Y (NAND3X1)                          0.25       2.93 r
+  U4/Y (INVX2)                             0.08       3.01 f
+  U10/Y (NAND3X1)                          0.13       3.15 r
+  U9/Y (OAI21X1)                           0.20       3.35 f
+  alucont[2] (out)                         0.00       3.35 f
+  data arrival time                                   3.35
+
+  clock vclk (rise edge)                  40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -3.35
+  -----------------------------------------------------------
+  slack (MET)                                        35.30
+
+
+  Startpoint: funct[2] (input port clocked by vclk)
+  Endpoint: alucont[2] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  funct[2] (in)                            0.06       2.36 r
+  U29/Y (INVX2)                            0.07       2.43 f
+  U30/Y (INVX2)                            0.11       2.54 r
+  U13/Y (NOR2X1)                           0.13       2.67 f
+  U12/Y (NAND3X1)                          0.25       2.92 r
+  U4/Y (INVX2)                             0.08       3.00 f
+  U10/Y (NAND3X1)                          0.13       3.14 r
+  U9/Y (OAI21X1)                           0.20       3.34 f
+  alucont[2] (out)                         0.00       3.34 f
+  data arrival time                                   3.34
+
+  clock vclk (rise edge)                  40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -3.34
+  -----------------------------------------------------------
+  slack (MET)                                        35.31
+
+
+1
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -nworst 5
+        -max_paths 5
+        -sort_by group
+Design : alucontrol
+Version: O-2018.06-SP1
+Date   : Tue Apr  7 16:01:51 2026
+****************************************
+
+Operating Conditions: typical   Library: osu05_stdcells
+Wire Load Model Mode: top
+
+  Startpoint: aluop[0] (input port clocked by vclk)
+  Endpoint: alucont[2] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 f
+  aluop[0] (in)                            0.07       2.37 f
+  U5/Y (INVX2)                             0.12       2.49 r
+  U9/Y (OAI21X1)                           0.21       2.70 f
+  alucont[2] (out)                         0.00       2.70 f
+  data arrival time                                   2.70
+
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  output external delay                   -1.65      -1.35
+  data required time                                 -1.35
+  -----------------------------------------------------------
+  data required time                                 -1.35
+  data arrival time                                  -2.70
+  -----------------------------------------------------------
+  slack (MET)                                         4.05
+
+
+  Startpoint: aluop[0] (input port clocked by vclk)
+  Endpoint: alucont[2] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  aluop[0] (in)                            0.06       2.36 r
+  U5/Y (INVX2)                             0.12       2.48 f
+  U9/Y (OAI21X1)                           0.25       2.72 r
+  alucont[2] (out)                         0.00       2.72 r
+  data arrival time                                   2.72
+
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  output external delay                   -1.65      -1.35
+  data required time                                 -1.35
+  -----------------------------------------------------------
+  data required time                                 -1.35
+  data arrival time                                  -2.72
+  -----------------------------------------------------------
+  slack (MET)                                         4.07
+
+
+  Startpoint: aluop[1] (input port clocked by vclk)
+  Endpoint: alucont[1] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  aluop[1] (in)                            0.06       2.36 r
+  U35/Y (INVX2)                            0.07       2.43 f
+  U36/Y (INVX2)                            0.13       2.55 r
+  U11/Y (OAI21X1)                          0.20       2.75 f
+  alucont[1] (out)                         0.00       2.75 f
+  data arrival time                                   2.75
+
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  output external delay                   -1.65      -1.35
+  data required time                                 -1.35
+  -----------------------------------------------------------
+  data required time                                 -1.35
+  data arrival time                                  -2.75
+  -----------------------------------------------------------
+  slack (MET)                                         4.10
+
+
+  Startpoint: funct[4] (input port clocked by vclk)
+  Endpoint: alucont[0] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 f
+  funct[4] (in)                            0.07       2.37 f
+  U23/Y (INVX2)                            0.10       2.47 r
+  U17/Y (NAND3X1)                          0.08       2.55 f
+  U15/Y (NOR2X1)                           0.22       2.77 r
+  alucont[0] (out)                         0.00       2.77 r
+  data arrival time                                   2.77
+
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  output external delay                   -1.65      -1.35
+  data required time                                 -1.35
+  -----------------------------------------------------------
+  data required time                                 -1.35
+  data arrival time                                  -2.77
+  -----------------------------------------------------------
+  slack (MET)                                         4.12
+
+
+  Startpoint: aluop[1] (input port clocked by vclk)
+  Endpoint: alucont[2] (output port clocked by vclk)
+  Path Group: vclk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  aluop[1] (in)                            0.06       2.36 r
+  U35/Y (INVX2)                            0.07       2.43 f
+  U36/Y (INVX2)                            0.13       2.55 r
+  U9/Y (OAI21X1)                           0.23       2.78 f
+  alucont[2] (out)                         0.00       2.78 f
+  data arrival time                                   2.78
+
+  clock vclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  output external delay                   -1.65      -1.35
+  data required time                                 -1.35
+  -----------------------------------------------------------
+  data required time                                 -1.35
+  data arrival time                                  -2.78
+  -----------------------------------------------------------
+  slack (MET)                                         4.13
+
+
+1

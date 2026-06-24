@@ -1,0 +1,574 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nworst 5
+        -max_paths 5
+        -sort_by group
+Design : mips
+Version: O-2018.06-SP1
+Date   : Wed Apr  8 15:57:04 2026
+****************************************
+
+Operating Conditions: typical   Library: osu05_stdcells
+Wire Load Model Mode: top
+
+  Startpoint: cont/state_reg_2_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/pcreg/q_reg_4_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.30       0.30
+  cont/state_reg_2_/CLK (DFFPOSX1)                        0.00       0.30 r
+  cont/state_reg_2_/Q (DFFPOSX1)                          0.43       0.73 f
+  cont/U36/Y (INVX2)                                      0.19       0.92 r
+  cont/U88/Y (NAND2X1)                                    0.19       1.11 f
+  cont/U34/Y (INVX2)                                      0.17       1.28 r
+  cont/U85/Y (NAND3X1)                                    0.12       1.40 f
+  cont/U26/Y (INVX2)                                      0.34       1.75 r
+  cont/U57/Y (NOR2X1)                                     0.25       1.99 f
+  cont/U56/Y (NAND3X1)                                    0.22       2.21 r
+  cont/U25/Y (INVX2)                                      0.10       2.31 f
+  cont/U55/Y (NAND2X1)                                    0.22       2.54 r
+  cont/alusrcb[0] (controller)                            0.00       2.54 r
+  dp/alusrcb[0] (datapath)                                0.00       2.54 r
+  dp/src2mux/s[0] (mux4_1)                                0.00       2.54 r
+  dp/src2mux/U28/Y (NOR2X1)                               0.73       3.26 f
+  dp/src2mux/U27/Y (AOI22X1)                              0.22       3.48 r
+  dp/src2mux/U25/Y (NAND2X1)                              0.17       3.65 f
+  dp/src2mux/y[0] (mux4_1)                                0.00       3.65 f
+  dp/alunit/b[0] (alu)                                    0.00       3.65 f
+  dp/alunit/U48/Y (XOR2X1)                                0.30       3.95 f
+  dp/alunit/add_1_root_add_21_2/B[0] (alu_DW01_add_0)     0.00       3.95 f
+  dp/alunit/add_1_root_add_21_2/U1_0/YC (FAX1)            0.46       4.42 f
+  dp/alunit/add_1_root_add_21_2/U1_1/YC (FAX1)            0.46       4.87 f
+  dp/alunit/add_1_root_add_21_2/U1_2/YC (FAX1)            0.45       5.33 f
+  dp/alunit/add_1_root_add_21_2/U1_3/YC (FAX1)            0.45       5.78 f
+  dp/alunit/add_1_root_add_21_2/U1_4/YC (FAX1)            0.45       6.23 f
+  dp/alunit/add_1_root_add_21_2/U1_5/YC (FAX1)            0.45       6.69 f
+  dp/alunit/add_1_root_add_21_2/U1_6/YC (FAX1)            0.45       7.14 f
+  dp/alunit/add_1_root_add_21_2/U1_7/YS (FAX1)            0.48       7.63 r
+  dp/alunit/add_1_root_add_21_2/SUM[7] (alu_DW01_add_0)
+                                                          0.00       7.63 r
+  dp/alunit/U2/Y (AND2X2)                                 0.15       7.78 r
+  dp/alunit/U36/Y (AOI22X1)                               0.13       7.91 f
+  dp/alunit/U35/Y (NAND2X1)                               0.22       8.12 r
+  dp/alunit/result[0] (alu)                               0.00       8.12 r
+  dp/zd/a[0] (zerodetect)                                 0.00       8.12 r
+  dp/zd/U4/Y (NOR2X1)                                     0.15       8.27 f
+  dp/zd/U2/Y (NAND2X1)                                    0.15       8.42 r
+  dp/zd/U1/Y (NOR2X1)                                     0.15       8.57 f
+  dp/zd/y (zerodetect)                                    0.00       8.57 f
+  dp/zero (datapath)                                      0.00       8.57 f
+  cont/zero (controller)                                  0.00       8.57 f
+  cont/U45/Y (AOI21X1)                                    0.13       8.69 r
+  cont/U44/Y (NAND2X1)                                    0.08       8.78 f
+  cont/pcen (controller)                                  0.00       8.78 f
+  dp/pcen (datapath)                                      0.00       8.78 f
+  dp/pcreg/en (flopenr)                                   0.00       8.78 f
+  dp/pcreg/U11/Y (INVX2)                                  0.07       8.85 r
+  dp/pcreg/U21/Y (NOR2X1)                                 0.74       9.59 f
+  dp/pcreg/U20/Y (NOR2X1)                                 0.67      10.26 r
+  dp/pcreg/U16/Y (AOI22X1)                                0.17      10.42 f
+  dp/pcreg/U7/Y (INVX2)                                   0.10      10.52 r
+  dp/pcreg/q_reg_4_/D (DFFPOSX1)                          0.00      10.52 r
+  data arrival time                                                 10.52
+
+  clock clk (rise edge)                                  40.00      40.00
+  clock network delay (ideal)                             0.30      40.30
+  dp/pcreg/q_reg_4_/CLK (DFFPOSX1)                        0.00      40.30 r
+  library setup time                                     -0.30      40.00
+  data required time                                                40.00
+  --------------------------------------------------------------------------
+  data required time                                                40.00
+  data arrival time                                                -10.52
+  --------------------------------------------------------------------------
+  slack (MET)                                                       29.48
+
+
+  Startpoint: cont/state_reg_2_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/pcreg/q_reg_3_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.30       0.30
+  cont/state_reg_2_/CLK (DFFPOSX1)                        0.00       0.30 r
+  cont/state_reg_2_/Q (DFFPOSX1)                          0.43       0.73 f
+  cont/U36/Y (INVX2)                                      0.19       0.92 r
+  cont/U88/Y (NAND2X1)                                    0.19       1.11 f
+  cont/U34/Y (INVX2)                                      0.17       1.28 r
+  cont/U85/Y (NAND3X1)                                    0.12       1.40 f
+  cont/U26/Y (INVX2)                                      0.34       1.75 r
+  cont/U57/Y (NOR2X1)                                     0.25       1.99 f
+  cont/U56/Y (NAND3X1)                                    0.22       2.21 r
+  cont/U25/Y (INVX2)                                      0.10       2.31 f
+  cont/U55/Y (NAND2X1)                                    0.22       2.54 r
+  cont/alusrcb[0] (controller)                            0.00       2.54 r
+  dp/alusrcb[0] (datapath)                                0.00       2.54 r
+  dp/src2mux/s[0] (mux4_1)                                0.00       2.54 r
+  dp/src2mux/U28/Y (NOR2X1)                               0.73       3.26 f
+  dp/src2mux/U27/Y (AOI22X1)                              0.22       3.48 r
+  dp/src2mux/U25/Y (NAND2X1)                              0.17       3.65 f
+  dp/src2mux/y[0] (mux4_1)                                0.00       3.65 f
+  dp/alunit/b[0] (alu)                                    0.00       3.65 f
+  dp/alunit/U48/Y (XOR2X1)                                0.30       3.95 f
+  dp/alunit/add_1_root_add_21_2/B[0] (alu_DW01_add_0)     0.00       3.95 f
+  dp/alunit/add_1_root_add_21_2/U1_0/YC (FAX1)            0.46       4.42 f
+  dp/alunit/add_1_root_add_21_2/U1_1/YC (FAX1)            0.46       4.87 f
+  dp/alunit/add_1_root_add_21_2/U1_2/YC (FAX1)            0.45       5.33 f
+  dp/alunit/add_1_root_add_21_2/U1_3/YC (FAX1)            0.45       5.78 f
+  dp/alunit/add_1_root_add_21_2/U1_4/YC (FAX1)            0.45       6.23 f
+  dp/alunit/add_1_root_add_21_2/U1_5/YC (FAX1)            0.45       6.69 f
+  dp/alunit/add_1_root_add_21_2/U1_6/YC (FAX1)            0.45       7.14 f
+  dp/alunit/add_1_root_add_21_2/U1_7/YS (FAX1)            0.48       7.63 r
+  dp/alunit/add_1_root_add_21_2/SUM[7] (alu_DW01_add_0)
+                                                          0.00       7.63 r
+  dp/alunit/U2/Y (AND2X2)                                 0.15       7.78 r
+  dp/alunit/U36/Y (AOI22X1)                               0.13       7.91 f
+  dp/alunit/U35/Y (NAND2X1)                               0.22       8.12 r
+  dp/alunit/result[0] (alu)                               0.00       8.12 r
+  dp/zd/a[0] (zerodetect)                                 0.00       8.12 r
+  dp/zd/U4/Y (NOR2X1)                                     0.15       8.27 f
+  dp/zd/U2/Y (NAND2X1)                                    0.15       8.42 r
+  dp/zd/U1/Y (NOR2X1)                                     0.15       8.57 f
+  dp/zd/y (zerodetect)                                    0.00       8.57 f
+  dp/zero (datapath)                                      0.00       8.57 f
+  cont/zero (controller)                                  0.00       8.57 f
+  cont/U45/Y (AOI21X1)                                    0.13       8.69 r
+  cont/U44/Y (NAND2X1)                                    0.08       8.78 f
+  cont/pcen (controller)                                  0.00       8.78 f
+  dp/pcen (datapath)                                      0.00       8.78 f
+  dp/pcreg/en (flopenr)                                   0.00       8.78 f
+  dp/pcreg/U11/Y (INVX2)                                  0.07       8.85 r
+  dp/pcreg/U21/Y (NOR2X1)                                 0.74       9.59 f
+  dp/pcreg/U20/Y (NOR2X1)                                 0.67      10.26 r
+  dp/pcreg/U15/Y (AOI22X1)                                0.17      10.42 f
+  dp/pcreg/U8/Y (INVX2)                                   0.10      10.52 r
+  dp/pcreg/q_reg_3_/D (DFFPOSX1)                          0.00      10.52 r
+  data arrival time                                                 10.52
+
+  clock clk (rise edge)                                  40.00      40.00
+  clock network delay (ideal)                             0.30      40.30
+  dp/pcreg/q_reg_3_/CLK (DFFPOSX1)                        0.00      40.30 r
+  library setup time                                     -0.30      40.00
+  data required time                                                40.00
+  --------------------------------------------------------------------------
+  data required time                                                40.00
+  data arrival time                                                -10.52
+  --------------------------------------------------------------------------
+  slack (MET)                                                       29.48
+
+
+  Startpoint: cont/state_reg_2_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/pcreg/q_reg_2_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.30       0.30
+  cont/state_reg_2_/CLK (DFFPOSX1)                        0.00       0.30 r
+  cont/state_reg_2_/Q (DFFPOSX1)                          0.43       0.73 f
+  cont/U36/Y (INVX2)                                      0.19       0.92 r
+  cont/U88/Y (NAND2X1)                                    0.19       1.11 f
+  cont/U34/Y (INVX2)                                      0.17       1.28 r
+  cont/U85/Y (NAND3X1)                                    0.12       1.40 f
+  cont/U26/Y (INVX2)                                      0.34       1.75 r
+  cont/U57/Y (NOR2X1)                                     0.25       1.99 f
+  cont/U56/Y (NAND3X1)                                    0.22       2.21 r
+  cont/U25/Y (INVX2)                                      0.10       2.31 f
+  cont/U55/Y (NAND2X1)                                    0.22       2.54 r
+  cont/alusrcb[0] (controller)                            0.00       2.54 r
+  dp/alusrcb[0] (datapath)                                0.00       2.54 r
+  dp/src2mux/s[0] (mux4_1)                                0.00       2.54 r
+  dp/src2mux/U28/Y (NOR2X1)                               0.73       3.26 f
+  dp/src2mux/U27/Y (AOI22X1)                              0.22       3.48 r
+  dp/src2mux/U25/Y (NAND2X1)                              0.17       3.65 f
+  dp/src2mux/y[0] (mux4_1)                                0.00       3.65 f
+  dp/alunit/b[0] (alu)                                    0.00       3.65 f
+  dp/alunit/U48/Y (XOR2X1)                                0.30       3.95 f
+  dp/alunit/add_1_root_add_21_2/B[0] (alu_DW01_add_0)     0.00       3.95 f
+  dp/alunit/add_1_root_add_21_2/U1_0/YC (FAX1)            0.46       4.42 f
+  dp/alunit/add_1_root_add_21_2/U1_1/YC (FAX1)            0.46       4.87 f
+  dp/alunit/add_1_root_add_21_2/U1_2/YC (FAX1)            0.45       5.33 f
+  dp/alunit/add_1_root_add_21_2/U1_3/YC (FAX1)            0.45       5.78 f
+  dp/alunit/add_1_root_add_21_2/U1_4/YC (FAX1)            0.45       6.23 f
+  dp/alunit/add_1_root_add_21_2/U1_5/YC (FAX1)            0.45       6.69 f
+  dp/alunit/add_1_root_add_21_2/U1_6/YC (FAX1)            0.45       7.14 f
+  dp/alunit/add_1_root_add_21_2/U1_7/YS (FAX1)            0.48       7.63 r
+  dp/alunit/add_1_root_add_21_2/SUM[7] (alu_DW01_add_0)
+                                                          0.00       7.63 r
+  dp/alunit/U2/Y (AND2X2)                                 0.15       7.78 r
+  dp/alunit/U36/Y (AOI22X1)                               0.13       7.91 f
+  dp/alunit/U35/Y (NAND2X1)                               0.22       8.12 r
+  dp/alunit/result[0] (alu)                               0.00       8.12 r
+  dp/zd/a[0] (zerodetect)                                 0.00       8.12 r
+  dp/zd/U4/Y (NOR2X1)                                     0.15       8.27 f
+  dp/zd/U2/Y (NAND2X1)                                    0.15       8.42 r
+  dp/zd/U1/Y (NOR2X1)                                     0.15       8.57 f
+  dp/zd/y (zerodetect)                                    0.00       8.57 f
+  dp/zero (datapath)                                      0.00       8.57 f
+  cont/zero (controller)                                  0.00       8.57 f
+  cont/U45/Y (AOI21X1)                                    0.13       8.69 r
+  cont/U44/Y (NAND2X1)                                    0.08       8.78 f
+  cont/pcen (controller)                                  0.00       8.78 f
+  dp/pcen (datapath)                                      0.00       8.78 f
+  dp/pcreg/en (flopenr)                                   0.00       8.78 f
+  dp/pcreg/U11/Y (INVX2)                                  0.07       8.85 r
+  dp/pcreg/U21/Y (NOR2X1)                                 0.74       9.59 f
+  dp/pcreg/U20/Y (NOR2X1)                                 0.67      10.26 r
+  dp/pcreg/U14/Y (AOI22X1)                                0.17      10.42 f
+  dp/pcreg/U9/Y (INVX2)                                   0.10      10.52 r
+  dp/pcreg/q_reg_2_/D (DFFPOSX1)                          0.00      10.52 r
+  data arrival time                                                 10.52
+
+  clock clk (rise edge)                                  40.00      40.00
+  clock network delay (ideal)                             0.30      40.30
+  dp/pcreg/q_reg_2_/CLK (DFFPOSX1)                        0.00      40.30 r
+  library setup time                                     -0.30      40.00
+  data required time                                                40.00
+  --------------------------------------------------------------------------
+  data required time                                                40.00
+  data arrival time                                                -10.52
+  --------------------------------------------------------------------------
+  slack (MET)                                                       29.48
+
+
+  Startpoint: cont/state_reg_2_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/pcreg/q_reg_1_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.30       0.30
+  cont/state_reg_2_/CLK (DFFPOSX1)                        0.00       0.30 r
+  cont/state_reg_2_/Q (DFFPOSX1)                          0.43       0.73 f
+  cont/U36/Y (INVX2)                                      0.19       0.92 r
+  cont/U88/Y (NAND2X1)                                    0.19       1.11 f
+  cont/U34/Y (INVX2)                                      0.17       1.28 r
+  cont/U85/Y (NAND3X1)                                    0.12       1.40 f
+  cont/U26/Y (INVX2)                                      0.34       1.75 r
+  cont/U57/Y (NOR2X1)                                     0.25       1.99 f
+  cont/U56/Y (NAND3X1)                                    0.22       2.21 r
+  cont/U25/Y (INVX2)                                      0.10       2.31 f
+  cont/U55/Y (NAND2X1)                                    0.22       2.54 r
+  cont/alusrcb[0] (controller)                            0.00       2.54 r
+  dp/alusrcb[0] (datapath)                                0.00       2.54 r
+  dp/src2mux/s[0] (mux4_1)                                0.00       2.54 r
+  dp/src2mux/U28/Y (NOR2X1)                               0.73       3.26 f
+  dp/src2mux/U27/Y (AOI22X1)                              0.22       3.48 r
+  dp/src2mux/U25/Y (NAND2X1)                              0.17       3.65 f
+  dp/src2mux/y[0] (mux4_1)                                0.00       3.65 f
+  dp/alunit/b[0] (alu)                                    0.00       3.65 f
+  dp/alunit/U48/Y (XOR2X1)                                0.30       3.95 f
+  dp/alunit/add_1_root_add_21_2/B[0] (alu_DW01_add_0)     0.00       3.95 f
+  dp/alunit/add_1_root_add_21_2/U1_0/YC (FAX1)            0.46       4.42 f
+  dp/alunit/add_1_root_add_21_2/U1_1/YC (FAX1)            0.46       4.87 f
+  dp/alunit/add_1_root_add_21_2/U1_2/YC (FAX1)            0.45       5.33 f
+  dp/alunit/add_1_root_add_21_2/U1_3/YC (FAX1)            0.45       5.78 f
+  dp/alunit/add_1_root_add_21_2/U1_4/YC (FAX1)            0.45       6.23 f
+  dp/alunit/add_1_root_add_21_2/U1_5/YC (FAX1)            0.45       6.69 f
+  dp/alunit/add_1_root_add_21_2/U1_6/YC (FAX1)            0.45       7.14 f
+  dp/alunit/add_1_root_add_21_2/U1_7/YS (FAX1)            0.48       7.63 r
+  dp/alunit/add_1_root_add_21_2/SUM[7] (alu_DW01_add_0)
+                                                          0.00       7.63 r
+  dp/alunit/U2/Y (AND2X2)                                 0.15       7.78 r
+  dp/alunit/U36/Y (AOI22X1)                               0.13       7.91 f
+  dp/alunit/U35/Y (NAND2X1)                               0.22       8.12 r
+  dp/alunit/result[0] (alu)                               0.00       8.12 r
+  dp/zd/a[0] (zerodetect)                                 0.00       8.12 r
+  dp/zd/U4/Y (NOR2X1)                                     0.15       8.27 f
+  dp/zd/U2/Y (NAND2X1)                                    0.15       8.42 r
+  dp/zd/U1/Y (NOR2X1)                                     0.15       8.57 f
+  dp/zd/y (zerodetect)                                    0.00       8.57 f
+  dp/zero (datapath)                                      0.00       8.57 f
+  cont/zero (controller)                                  0.00       8.57 f
+  cont/U45/Y (AOI21X1)                                    0.13       8.69 r
+  cont/U44/Y (NAND2X1)                                    0.08       8.78 f
+  cont/pcen (controller)                                  0.00       8.78 f
+  dp/pcen (datapath)                                      0.00       8.78 f
+  dp/pcreg/en (flopenr)                                   0.00       8.78 f
+  dp/pcreg/U11/Y (INVX2)                                  0.07       8.85 r
+  dp/pcreg/U21/Y (NOR2X1)                                 0.74       9.59 f
+  dp/pcreg/U20/Y (NOR2X1)                                 0.67      10.26 r
+  dp/pcreg/U13/Y (AOI22X1)                                0.17      10.42 f
+  dp/pcreg/U10/Y (INVX2)                                  0.10      10.52 r
+  dp/pcreg/q_reg_1_/D (DFFPOSX1)                          0.00      10.52 r
+  data arrival time                                                 10.52
+
+  clock clk (rise edge)                                  40.00      40.00
+  clock network delay (ideal)                             0.30      40.30
+  dp/pcreg/q_reg_1_/CLK (DFFPOSX1)                        0.00      40.30 r
+  library setup time                                     -0.30      40.00
+  data required time                                                40.00
+  --------------------------------------------------------------------------
+  data required time                                                40.00
+  data arrival time                                                -10.52
+  --------------------------------------------------------------------------
+  slack (MET)                                                       29.48
+
+
+  Startpoint: cont/state_reg_2_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/pcreg/q_reg_0_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.30       0.30
+  cont/state_reg_2_/CLK (DFFPOSX1)                        0.00       0.30 r
+  cont/state_reg_2_/Q (DFFPOSX1)                          0.43       0.73 f
+  cont/U36/Y (INVX2)                                      0.19       0.92 r
+  cont/U88/Y (NAND2X1)                                    0.19       1.11 f
+  cont/U34/Y (INVX2)                                      0.17       1.28 r
+  cont/U85/Y (NAND3X1)                                    0.12       1.40 f
+  cont/U26/Y (INVX2)                                      0.34       1.75 r
+  cont/U57/Y (NOR2X1)                                     0.25       1.99 f
+  cont/U56/Y (NAND3X1)                                    0.22       2.21 r
+  cont/U25/Y (INVX2)                                      0.10       2.31 f
+  cont/U55/Y (NAND2X1)                                    0.22       2.54 r
+  cont/alusrcb[0] (controller)                            0.00       2.54 r
+  dp/alusrcb[0] (datapath)                                0.00       2.54 r
+  dp/src2mux/s[0] (mux4_1)                                0.00       2.54 r
+  dp/src2mux/U28/Y (NOR2X1)                               0.73       3.26 f
+  dp/src2mux/U27/Y (AOI22X1)                              0.22       3.48 r
+  dp/src2mux/U25/Y (NAND2X1)                              0.17       3.65 f
+  dp/src2mux/y[0] (mux4_1)                                0.00       3.65 f
+  dp/alunit/b[0] (alu)                                    0.00       3.65 f
+  dp/alunit/U48/Y (XOR2X1)                                0.30       3.95 f
+  dp/alunit/add_1_root_add_21_2/B[0] (alu_DW01_add_0)     0.00       3.95 f
+  dp/alunit/add_1_root_add_21_2/U1_0/YC (FAX1)            0.46       4.42 f
+  dp/alunit/add_1_root_add_21_2/U1_1/YC (FAX1)            0.46       4.87 f
+  dp/alunit/add_1_root_add_21_2/U1_2/YC (FAX1)            0.45       5.33 f
+  dp/alunit/add_1_root_add_21_2/U1_3/YC (FAX1)            0.45       5.78 f
+  dp/alunit/add_1_root_add_21_2/U1_4/YC (FAX1)            0.45       6.23 f
+  dp/alunit/add_1_root_add_21_2/U1_5/YC (FAX1)            0.45       6.69 f
+  dp/alunit/add_1_root_add_21_2/U1_6/YC (FAX1)            0.45       7.14 f
+  dp/alunit/add_1_root_add_21_2/U1_7/YS (FAX1)            0.48       7.63 r
+  dp/alunit/add_1_root_add_21_2/SUM[7] (alu_DW01_add_0)
+                                                          0.00       7.63 r
+  dp/alunit/U2/Y (AND2X2)                                 0.15       7.78 r
+  dp/alunit/U36/Y (AOI22X1)                               0.13       7.91 f
+  dp/alunit/U35/Y (NAND2X1)                               0.22       8.12 r
+  dp/alunit/result[0] (alu)                               0.00       8.12 r
+  dp/zd/a[0] (zerodetect)                                 0.00       8.12 r
+  dp/zd/U4/Y (NOR2X1)                                     0.15       8.27 f
+  dp/zd/U2/Y (NAND2X1)                                    0.15       8.42 r
+  dp/zd/U1/Y (NOR2X1)                                     0.15       8.57 f
+  dp/zd/y (zerodetect)                                    0.00       8.57 f
+  dp/zero (datapath)                                      0.00       8.57 f
+  cont/zero (controller)                                  0.00       8.57 f
+  cont/U45/Y (AOI21X1)                                    0.13       8.69 r
+  cont/U44/Y (NAND2X1)                                    0.08       8.78 f
+  cont/pcen (controller)                                  0.00       8.78 f
+  dp/pcen (datapath)                                      0.00       8.78 f
+  dp/pcreg/en (flopenr)                                   0.00       8.78 f
+  dp/pcreg/U11/Y (INVX2)                                  0.07       8.85 r
+  dp/pcreg/U21/Y (NOR2X1)                                 0.74       9.59 f
+  dp/pcreg/U20/Y (NOR2X1)                                 0.67      10.26 r
+  dp/pcreg/U12/Y (AOI22X1)                                0.17      10.42 f
+  dp/pcreg/U3/Y (INVX2)                                   0.10      10.52 r
+  dp/pcreg/q_reg_0_/D (DFFPOSX1)                          0.00      10.52 r
+  data arrival time                                                 10.52
+
+  clock clk (rise edge)                                  40.00      40.00
+  clock network delay (ideal)                             0.30      40.30
+  dp/pcreg/q_reg_0_/CLK (DFFPOSX1)                        0.00      40.30 r
+  library setup time                                     -0.30      40.00
+  data required time                                                40.00
+  --------------------------------------------------------------------------
+  data required time                                                40.00
+  data arrival time                                                -10.52
+  --------------------------------------------------------------------------
+  slack (MET)                                                       29.48
+
+
+1
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -nworst 5
+        -max_paths 5
+        -sort_by group
+Design : mips
+Version: O-2018.06-SP1
+Date   : Wed Apr  8 15:57:04 2026
+****************************************
+
+Operating Conditions: typical   Library: osu05_stdcells
+Wire Load Model Mode: top
+
+  Startpoint: dp/ir1/q_reg_7_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/ir1/q_reg_7_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_7_/CLK (DFFPOSX1)           0.00       0.30 r
+  dp/ir1/q_reg_7_/Q (DFFPOSX1)             0.21       0.51 r
+  dp/ir1/U17/Y (AOI22X1)                   0.11       0.62 f
+  dp/ir1/U2/Y (INVX2)                      0.06       0.68 r
+  dp/ir1/q_reg_7_/D (DFFPOSX1)             0.00       0.68 r
+  data arrival time                                   0.68
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_7_/CLK (DFFPOSX1)           0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.68
+  -----------------------------------------------------------
+  slack (MET)                                         0.47
+
+
+  Startpoint: dp/ir1/q_reg_6_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/ir1/q_reg_6_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_6_/CLK (DFFPOSX1)           0.00       0.30 r
+  dp/ir1/q_reg_6_/Q (DFFPOSX1)             0.21       0.51 r
+  dp/ir1/U15/Y (AOI22X1)                   0.11       0.62 f
+  dp/ir1/U4/Y (INVX2)                      0.06       0.68 r
+  dp/ir1/q_reg_6_/D (DFFPOSX1)             0.00       0.68 r
+  data arrival time                                   0.68
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_6_/CLK (DFFPOSX1)           0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.68
+  -----------------------------------------------------------
+  slack (MET)                                         0.47
+
+
+  Startpoint: dp/ir1/q_reg_2_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/ir1/q_reg_2_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_2_/CLK (DFFPOSX1)           0.00       0.30 r
+  dp/ir1/q_reg_2_/Q (DFFPOSX1)             0.21       0.51 r
+  dp/ir1/U7/Y (AOI22X1)                    0.11       0.62 f
+  dp/ir1/U12/Y (INVX2)                     0.06       0.68 r
+  dp/ir1/q_reg_2_/D (DFFPOSX1)             0.00       0.68 r
+  data arrival time                                   0.68
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_2_/CLK (DFFPOSX1)           0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.68
+  -----------------------------------------------------------
+  slack (MET)                                         0.47
+
+
+  Startpoint: dp/ir1/q_reg_1_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/ir1/q_reg_1_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_1_/CLK (DFFPOSX1)           0.00       0.30 r
+  dp/ir1/q_reg_1_/Q (DFFPOSX1)             0.21       0.51 r
+  dp/ir1/U5/Y (AOI22X1)                    0.11       0.62 f
+  dp/ir1/U14/Y (INVX2)                     0.06       0.68 r
+  dp/ir1/q_reg_1_/D (DFFPOSX1)             0.00       0.68 r
+  data arrival time                                   0.68
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_1_/CLK (DFFPOSX1)           0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.68
+  -----------------------------------------------------------
+  slack (MET)                                         0.47
+
+
+  Startpoint: dp/ir1/q_reg_0_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dp/ir1/q_reg_0_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_0_/CLK (DFFPOSX1)           0.00       0.30 r
+  dp/ir1/q_reg_0_/Q (DFFPOSX1)             0.21       0.51 r
+  dp/ir1/U3/Y (AOI22X1)                    0.11       0.62 f
+  dp/ir1/U16/Y (INVX2)                     0.06       0.68 r
+  dp/ir1/q_reg_0_/D (DFFPOSX1)             0.00       0.68 r
+  data arrival time                                   0.68
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  dp/ir1/q_reg_0_/CLK (DFFPOSX1)           0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.68
+  -----------------------------------------------------------
+  slack (MET)                                         0.47
+
+
+1

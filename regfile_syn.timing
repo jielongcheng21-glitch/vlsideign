@@ -1,0 +1,349 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nworst 5
+        -max_paths 5
+        -sort_by group
+Design : regfile
+Version: O-2018.06-SP1
+Date   : Tue Apr  7 16:04:35 2026
+****************************************
+
+Operating Conditions: typical   Library: osu05_stdcells
+Wire Load Model Mode: top
+
+  Startpoint: ra1[2] (input port clocked by clk)
+  Endpoint: rd1[4] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  ra1[2] (in)                              0.06       2.36 r
+  U193/Y (INVX2)                           0.13       2.49 f
+  U194/Y (INVX2)                           0.13       2.61 r
+  U210/Y (OR2X1)                           0.25       2.86 r
+  U200/Y (INVX2)                           0.57       3.43 f
+  U243/Y (AOI22X1)                         0.23       3.65 r
+  U244/Y (AOI21X1)                         0.15       3.80 f
+  U245/Y (OR2X1)                           0.18       3.98 f
+  U15/Y (AND2X2)                           0.26       4.24 f
+  rd1[4] (out)                             0.00       4.24 f
+  data arrival time                                   4.24
+
+  clock clk (rise edge)                   40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -4.24
+  -----------------------------------------------------------
+  slack (MET)                                        34.41
+
+
+  Startpoint: ra1[2] (input port clocked by clk)
+  Endpoint: rd1[3] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  ra1[2] (in)                              0.06       2.36 r
+  U193/Y (INVX2)                           0.13       2.49 f
+  U194/Y (INVX2)                           0.13       2.61 r
+  U210/Y (OR2X1)                           0.25       2.86 r
+  U200/Y (INVX2)                           0.57       3.43 f
+  U236/Y (AOI22X1)                         0.23       3.65 r
+  U237/Y (AOI21X1)                         0.15       3.80 f
+  U238/Y (OR2X1)                           0.18       3.98 f
+  U16/Y (AND2X2)                           0.26       4.24 f
+  rd1[3] (out)                             0.00       4.24 f
+  data arrival time                                   4.24
+
+  clock clk (rise edge)                   40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -4.24
+  -----------------------------------------------------------
+  slack (MET)                                        34.41
+
+
+  Startpoint: ra1[2] (input port clocked by clk)
+  Endpoint: rd1[2] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  ra1[2] (in)                              0.06       2.36 r
+  U193/Y (INVX2)                           0.13       2.49 f
+  U194/Y (INVX2)                           0.13       2.61 r
+  U210/Y (OR2X1)                           0.25       2.86 r
+  U200/Y (INVX2)                           0.57       3.43 f
+  U229/Y (AOI22X1)                         0.23       3.65 r
+  U230/Y (AOI21X1)                         0.15       3.80 f
+  U231/Y (OR2X1)                           0.18       3.98 f
+  U17/Y (AND2X2)                           0.26       4.24 f
+  rd1[2] (out)                             0.00       4.24 f
+  data arrival time                                   4.24
+
+  clock clk (rise edge)                   40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -4.24
+  -----------------------------------------------------------
+  slack (MET)                                        34.41
+
+
+  Startpoint: ra1[2] (input port clocked by clk)
+  Endpoint: rd1[1] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  ra1[2] (in)                              0.06       2.36 r
+  U193/Y (INVX2)                           0.13       2.49 f
+  U194/Y (INVX2)                           0.13       2.61 r
+  U210/Y (OR2X1)                           0.25       2.86 r
+  U200/Y (INVX2)                           0.57       3.43 f
+  U222/Y (AOI22X1)                         0.23       3.65 r
+  U223/Y (AOI21X1)                         0.15       3.80 f
+  U224/Y (OR2X1)                           0.18       3.98 f
+  U18/Y (AND2X2)                           0.26       4.24 f
+  rd1[1] (out)                             0.00       4.24 f
+  data arrival time                                   4.24
+
+  clock clk (rise edge)                   40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -4.24
+  -----------------------------------------------------------
+  slack (MET)                                        34.41
+
+
+  Startpoint: ra1[2] (input port clocked by clk)
+  Endpoint: rd1[0] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  input external delay                     2.00       2.30 r
+  ra1[2] (in)                              0.06       2.36 r
+  U193/Y (INVX2)                           0.13       2.49 f
+  U194/Y (INVX2)                           0.13       2.61 r
+  U210/Y (OR2X1)                           0.25       2.86 r
+  U200/Y (INVX2)                           0.57       3.43 f
+  U215/Y (AOI22X1)                         0.23       3.65 r
+  U216/Y (AOI21X1)                         0.15       3.80 f
+  U217/Y (OR2X1)                           0.18       3.98 f
+  U19/Y (AND2X2)                           0.26       4.24 f
+  rd1[0] (out)                             0.00       4.24 f
+  data arrival time                                   4.24
+
+  clock clk (rise edge)                   40.00      40.00
+  clock network delay (ideal)              0.30      40.30
+  output external delay                   -1.65      38.65
+  data required time                                 38.65
+  -----------------------------------------------------------
+  data required time                                 38.65
+  data arrival time                                  -4.24
+  -----------------------------------------------------------
+  slack (MET)                                        34.41
+
+
+1
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -nworst 5
+        -max_paths 5
+        -sort_by group
+Design : regfile
+Version: O-2018.06-SP1
+Date   : Tue Apr  7 16:04:35 2026
+****************************************
+
+Operating Conditions: typical   Library: osu05_stdcells
+Wire Load Model Mode: top
+
+  Startpoint: REGS_reg_0__4_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: REGS_reg_0__4_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__4_/CLK (DFFPOSX1)            0.00       0.30 r
+  REGS_reg_0__4_/Q (DFFPOSX1)              0.27       0.57 r
+  U157/Y (NAND2X1)                         0.06       0.63 f
+  U156/Y (OAI21X1)                         0.09       0.72 r
+  REGS_reg_0__4_/D (DFFPOSX1)              0.00       0.72 r
+  data arrival time                                   0.72
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__4_/CLK (DFFPOSX1)            0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.72
+  -----------------------------------------------------------
+  slack (MET)                                         0.51
+
+
+  Startpoint: REGS_reg_0__3_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: REGS_reg_0__3_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__3_/CLK (DFFPOSX1)            0.00       0.30 r
+  REGS_reg_0__3_/Q (DFFPOSX1)              0.27       0.57 r
+  U160/Y (NAND2X1)                         0.06       0.63 f
+  U159/Y (OAI21X1)                         0.09       0.72 r
+  REGS_reg_0__3_/D (DFFPOSX1)              0.00       0.72 r
+  data arrival time                                   0.72
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__3_/CLK (DFFPOSX1)            0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.72
+  -----------------------------------------------------------
+  slack (MET)                                         0.51
+
+
+  Startpoint: REGS_reg_0__2_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: REGS_reg_0__2_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__2_/CLK (DFFPOSX1)            0.00       0.30 r
+  REGS_reg_0__2_/Q (DFFPOSX1)              0.27       0.57 r
+  U163/Y (NAND2X1)                         0.06       0.63 f
+  U162/Y (OAI21X1)                         0.09       0.72 r
+  REGS_reg_0__2_/D (DFFPOSX1)              0.00       0.72 r
+  data arrival time                                   0.72
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__2_/CLK (DFFPOSX1)            0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.72
+  -----------------------------------------------------------
+  slack (MET)                                         0.51
+
+
+  Startpoint: REGS_reg_0__1_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: REGS_reg_0__1_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__1_/CLK (DFFPOSX1)            0.00       0.30 r
+  REGS_reg_0__1_/Q (DFFPOSX1)              0.27       0.57 r
+  U166/Y (NAND2X1)                         0.06       0.63 f
+  U165/Y (OAI21X1)                         0.09       0.72 r
+  REGS_reg_0__1_/D (DFFPOSX1)              0.00       0.72 r
+  data arrival time                                   0.72
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__1_/CLK (DFFPOSX1)            0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.72
+  -----------------------------------------------------------
+  slack (MET)                                         0.51
+
+
+  Startpoint: REGS_reg_0__0_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: REGS_reg_0__0_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__0_/CLK (DFFPOSX1)            0.00       0.30 r
+  REGS_reg_0__0_/Q (DFFPOSX1)              0.27       0.57 r
+  U169/Y (NAND2X1)                         0.06       0.63 f
+  U168/Y (OAI21X1)                         0.09       0.72 r
+  REGS_reg_0__0_/D (DFFPOSX1)              0.00       0.72 r
+  data arrival time                                   0.72
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.30       0.30
+  REGS_reg_0__0_/CLK (DFFPOSX1)            0.00       0.30 r
+  library hold time                       -0.09       0.21
+  data required time                                  0.21
+  -----------------------------------------------------------
+  data required time                                  0.21
+  data arrival time                                  -0.72
+  -----------------------------------------------------------
+  slack (MET)                                         0.51
+
+
+1

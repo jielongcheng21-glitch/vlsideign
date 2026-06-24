@@ -1,0 +1,129 @@
+ 
+****************************************
+Report : area
+Design : alu
+Version: O-2018.06-SP1
+Date   : Tue Apr  7 15:57:10 2026
+****************************************
+
+Library(s) Used:
+
+    osu05_stdcells (File: /apps/design_kits/osu_stdcells_v2p7/synopsys/lib/ami05/osu05_stdcells.db)
+
+Number of ports:                           53
+Number of nets:                           135
+Number of cells:                           85
+Number of combinational cells:             84
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                         39
+Number of references:                      11
+
+Combinational area:              26010.000000
+Buf/Inv area:                     5688.000000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 26010.000000
+Total area:                 undefined
+1
+ 
+****************************************
+Report : cell
+Design : alu
+Version: O-2018.06-SP1
+Date   : Tue Apr  7 15:57:10 2026
+****************************************
+
+Attributes:
+   BO - reference allows boundary optimization
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+U2                        AND2X2          osu05_stdcells  288.000000
+U13                       OAI21X1         osu05_stdcells  207.000000
+U14                       AOI22X1         osu05_stdcells  360.000000
+U15                       OR2X1           osu05_stdcells  288.000000
+U16                       NAND2X1         osu05_stdcells  216.000000
+U17                       OAI21X1         osu05_stdcells  207.000000
+U18                       AOI22X1         osu05_stdcells  360.000000
+U19                       OAI21X1         osu05_stdcells  207.000000
+U20                       OAI21X1         osu05_stdcells  207.000000
+U21                       AOI22X1         osu05_stdcells  360.000000
+U22                       OAI21X1         osu05_stdcells  207.000000
+U23                       OAI21X1         osu05_stdcells  207.000000
+U24                       AOI22X1         osu05_stdcells  360.000000
+U25                       OAI21X1         osu05_stdcells  207.000000
+U26                       OAI21X1         osu05_stdcells  207.000000
+U27                       AOI22X1         osu05_stdcells  360.000000
+U28                       OAI21X1         osu05_stdcells  207.000000
+U29                       OAI21X1         osu05_stdcells  207.000000
+U30                       AOI22X1         osu05_stdcells  360.000000
+U31                       OAI21X1         osu05_stdcells  207.000000
+U32                       OAI21X1         osu05_stdcells  207.000000
+U33                       AOI22X1         osu05_stdcells  360.000000
+U34                       OAI21X1         osu05_stdcells  207.000000
+U35                       NAND2X1         osu05_stdcells  216.000000
+U36                       AOI22X1         osu05_stdcells  360.000000
+U37                       OAI21X1         osu05_stdcells  207.000000
+U38                       AOI22X1         osu05_stdcells  360.000000
+U40                       NOR2X1          osu05_stdcells  216.000000
+U41                       XNOR2X1         osu05_stdcells  504.000000
+U42                       XOR2X1          osu05_stdcells  504.000000
+U43                       XOR2X1          osu05_stdcells  504.000000
+U44                       XOR2X1          osu05_stdcells  504.000000
+U45                       XOR2X1          osu05_stdcells  504.000000
+U46                       XOR2X1          osu05_stdcells  504.000000
+U47                       XOR2X1          osu05_stdcells  504.000000
+U48                       XOR2X1          osu05_stdcells  504.000000
+U49                       AND2X2          osu05_stdcells  288.000000
+U50                       INVX2           osu05_stdcells  144.000000
+U51                       INVX2           osu05_stdcells  144.000000
+U52                       INVX2           osu05_stdcells  144.000000
+U53                       INVX2           osu05_stdcells  144.000000
+U54                       INVX2           osu05_stdcells  144.000000
+U55                       INVX2           osu05_stdcells  144.000000
+U56                       INVX2           osu05_stdcells  144.000000
+U57                       INVX2           osu05_stdcells  144.000000
+U58                       INVX2           osu05_stdcells  144.000000
+U59                       INVX2           osu05_stdcells  144.000000
+U60                       INVX2           osu05_stdcells  144.000000
+U61                       INVX2           osu05_stdcells  144.000000
+U62                       INVX2           osu05_stdcells  144.000000
+U63                       INVX2           osu05_stdcells  144.000000
+U64                       INVX2           osu05_stdcells  144.000000
+U65                       INVX2           osu05_stdcells  144.000000
+U66                       INVX2           osu05_stdcells  144.000000
+U67                       INVX2           osu05_stdcells  144.000000
+U68                       INVX2           osu05_stdcells  144.000000
+U69                       INVX2           osu05_stdcells  144.000000
+U70                       INVX2           osu05_stdcells  144.000000
+U71                       INVX2           osu05_stdcells  144.000000
+U72                       INVX2           osu05_stdcells  144.000000
+U73                       INVX2           osu05_stdcells  144.000000
+U74                       INVX2           osu05_stdcells  144.000000
+U75                       INVX2           osu05_stdcells  144.000000
+U76                       INVX2           osu05_stdcells  144.000000
+U77                       INVX2           osu05_stdcells  144.000000
+U78                       INVX2           osu05_stdcells  144.000000
+U79                       INVX2           osu05_stdcells  144.000000
+U80                       INVX2           osu05_stdcells  144.000000
+U81                       INVX2           osu05_stdcells  144.000000
+U82                       INVX2           osu05_stdcells  144.000000
+U83                       INVX2           osu05_stdcells  144.000000
+U84                       INVX2           osu05_stdcells  144.000000
+U85                       INVX2           osu05_stdcells  144.000000
+U86                       BUFX2           osu05_stdcells  216.000000
+U87                       INVX2           osu05_stdcells  144.000000
+U88                       INVX2           osu05_stdcells  144.000000
+add_1_root_add_21_2       alu_DW01_add_0                  8640.000000
+                                                                    BO, h
+--------------------------------------------------------------------------------
+Total 77 cells                                            26010.000000
+1
